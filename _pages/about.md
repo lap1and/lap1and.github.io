@@ -7,7 +7,11 @@ redirect_from:
   - /about.html
 ---
 
-HUST CSE Ph.D Student'23 advised by [Peng Xu](https://faculty.hust.edu.cn/xupeng1/zh_CN/index.htm), interest in cryptography, secure computation, and high performance computating.
+Ph.D. student '23 in Cyber Science and Engineering @ HUST, supervised by Prof. [Peng Xu](https://faculty.hust.edu.cn/xupeng1/zh_CN/index.htm). My research interests lie in cryptography, secure computation, and high-performance computing.
+
+# EDUCATION
+- 2023.09 - Now, Ph.D. of Cyber Science and Engineering, Huazhong University of Science and Technology, China
+- 2019.09 - 2023.06, Bachelor of Cyber Science and Engineering, Huazhong University of Science and Technology, China
 
 # NEWS
 > **2026.06:** Our paper was accepted by ESORICS'26.
@@ -23,28 +27,27 @@ HUST CSE Ph.D Student'23 advised by [Peng Xu](https://faculty.hust.edu.cn/xupeng
 
 # PUBLICATIONS
 - **AMG: Memory Efficient Architecture for FHE-based Secure Matrix Multiplication on GPU**
-<br>**Yifan Yang***, Jiayu Dong, Mengxi Fan, Peng Xu, Wei Wang, Guomin Yang.
+<br>**Yifan Yang**, Jiayu Dong, Mengxi Fan, Peng Xu, Wei Wang, Guomin Yang.
 <br><font color="#ac2669" size="2">[ESORICS'26]</font> 31st European Symposium on Research in Computer Security.
 
 - **Anamorphic Commitment: Robust Privacy Under Coercion and Parameter Tampering**
 <br>Weiqi Wang, Yubo Zheng, Peng Xu, Wei Wang, Rongmao Chen, **Yifan Yang**, Moti Yung.
-<br><font color="#ac2669" size="2">[SCIS'26]</font> Science China Information Sciences.
+<br><font color="#ac2669" size="2">[SCIS'26]</font> Science China Information Sciences 2026.
 
 - **Privacy-Preserving CNN Inference on FPGA Framework with High Throughput**
 <br>Qidong Chen, **Yifan Yang**, Wenpeng Zhao, Yijie Wang, Zhaojun Lu, Peng Xu and Jiliang Zhang.
 <br><font color="#ac2669" size="2">[AsianHOST'25]</font> 2025 Asian Hardware Oriented Security and Trust Symposium.
 
 - **Athena: Accelerating KeySwitch and Bootstrapping for Fully Homomorphic Encryption on CUDA GPU**
-<br>Y**Yifan Yang**, Kexin Zhang, Peng Xu, Zhaojun Lu, Wei Wang, Weiqi Wang, Kaitai Liang.
+<br>**Yifan Yang**, Kexin Zhang, Peng Xu, Zhaojun Lu, Wei Wang, Weiqi Wang, Kaitai Liang.
 <br><font color="#ac2669" size="2">[ESORICS'25]</font> 30th European Symposium on Research in Computer Security.
 
 - **An FPGA-based Key-Switching Acceleratorwith Ultra-High Throughput for FHE**
 <br>Zhaojun Lu, Peng Xu, Yijie Wang, **Yifan Yang**, Qidong Chen, Weizong Yu, Gang Qu.
 <br><font color="#ac2669" size="2">[ICCAD'24]</font> Proceedings of the 43rd IEEE/ACM International Conference on Computer-Aided Design.
 
-# EDUCATION
-- 2023.09 - Now, Ph.D of Cyber Science and Engineering, Huazhong University of Science and Technology, China
-- 2019.09 - 2023.06, Bachelor of Cyber Science and Engineering, Huazhong University of Science and Technology, China
+# Open Sources
+- **Hi-FHE**: A Kunpeng 920-based FHE acceleration system ([Gitee](https://gitee.com/openeuler/Hi-FHE))
 
 # HONORS & AWARDS
 <div style="display: flex; flex-wrap: wrap;">
