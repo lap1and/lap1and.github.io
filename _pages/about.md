@@ -54,6 +54,8 @@ Ph.D. student '23 in Cyber Science and Engineering @ HUST, supervised by Prof. [
   <div style="flex: 1; min-width: 250px; margin-right: 40px;">
     <h3>Academic:</h3>
     <ul>
+      <li>2026 - National Scholarship</li>
+      <li>2026 - Self-Improvement Scholarship</li>
       <li>2025 - Science and Technology Innovation Scholarship</li>
       <li>2023, 2024, 2025 - Academic Scholarship</li>
       <li>2023 - Outstanding Graduate</li>
